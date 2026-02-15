@@ -1,0 +1,6 @@
+com\example\crud\repository\ItemRepository.class
+com\example\crud\controller\ItemController.class
+com\example\crud\CrudApplication.class
+com\example\crud\config\WebConfig.class
+com\example\crud\entity\Item.class
+com\example\crud\service\ItemService.class
